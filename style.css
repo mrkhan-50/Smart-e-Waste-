@@ -1,0 +1,82 @@
+/* Futuristic eco theme for e-waste sorter */
+body{
+  margin:0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg,#071425,#0b3b2a);
+  color:#e6fff2;
+}
+.container{
+  max-width:920px;
+  margin:30px auto;
+  padding:24px;
+  border-radius:14px;
+  background: rgba(255,255,255,0.03);
+  box-shadow:0 10px 30px rgba(0,0,0,0.5);
+  border:1px solid rgba(0,255,140,0.08);
+}
+h1{
+  color:#7CFC00;
+  text-align:center;
+  margin:0 0 6px;
+  text-shadow:0 0 12px rgba(0,255,140,0.12);
+}
+.subtitle{
+  text-align:center;
+  color:#bfffd6;
+  margin-bottom:18px;
+}
+.controls{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  justify-content:center;
+  margin-bottom:12px;
+}
+.controls input[type=file],
+.controls input[type=text],
+.controls select{
+  padding:10px;
+  border-radius:8px;
+  border:1px solid rgba(0,255,140,0.15);
+  background:rgba(255,255,255,0.02);
+  color:#e6fff2;
+}
+button{
+  padding:10px 14px;
+  border-radius:8px;
+  border:none;
+  background: linear-gradient(90deg,#00ff88,#00b36b);
+  color:#032a1f;
+  font-weight:600;
+  cursor:pointer;
+}
+.viewer{
+  display:flex;
+  gap:20px;
+  align-items:center;
+  justify-content:center;
+  margin-top:12px;
+}
+#preview{
+  border-radius:10px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.6),0 0 24px rgba(0,255,140,0.06) inset;
+  background:#071425;
+}
+.results{
+  margin-top:18px;
+  padding:14px;
+  border-radius:10px;
+  background: rgba(0,0,0,0.25);
+  border:1px solid rgba(0,255,140,0.06);
+}
+#predList{ font-size:16px; margin-bottom:8px; }
+#binResult{
+  padding:12px;
+  border-radius:8px;
+  background:linear-gradient(90deg, rgba(0,255,140,0.12), rgba(0,180,90,0.06));
+  color:#dfffe6;
+  font-weight:700;
+}
+#tips{ margin-top:10px; color:#c7ffd8; }
+.footer{ text-align:center; margin-top:12px; opacity:0.9; color:#bfffd6; }
+.small-del{ padding:4px 8px; border-radius:6px; font-size:12px; }

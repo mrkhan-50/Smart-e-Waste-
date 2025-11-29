@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart e-Waste Sorter</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.8.0/dist/tf.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>♻️ Smart e-Waste Sorter</h1>
+    <p class="subtitle">Upload or point the camera — I'll tell you the correct recycling bin</p>
+
+    <div class="controls">
+      <input type="file" id="imgUpload" accept="image/*" />
+      <button id="cameraBtn">Use Webcam</button>
+      <button id="stopCamBtn" style="display:none">Stop Webcam</button>
+      <select id="modelSelect">
+        <option value="local">Use local model (./model/)</option>
+        <option value="tm">Use Teachable Machine (paste URL below)</option>
+      </select>
+      <input id="tmUrl" placeholder="(Optional) Paste TeachableMachine model URL" />
+      <button id="loadModelBtn">Load Model</button>
+    </div>
+
+    <div class="viewer">
+      <video id="webcam" autoplay playsinline style="display:none"></video>
+      <canvas id="preview" width="320" height="240"></canvas>
+    </div>
+
+    <div class="results">
+      <h2>Prediction</h2>
+      <div id="predList">No image yet</div>
+      <h3>Recommended Bin</h3>
+      <div id="binResult">—</div>
+      <div id="tips"></div>
+    </div>
+
+    <div class="footer">
+      <small>Tip: Train a small Teachable Machine model with classes like <em>Battery, PCB, Charger, Plastic, Glass, Metal</em>.</small>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
